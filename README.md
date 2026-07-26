@@ -73,26 +73,15 @@ g++ .\cpp\Chess.cpp -o .\Chess.exe
 .\Chess.exe
 ```
 
-## Deploy to Vercel
-
-1. Push the complete project folder to GitHub.
-2. Import the repository into Vercel.
-3. Choose **Other** as the framework preset.
-4. Select the repository **root** as the Root Directory.
-5. Leave the build and output settings blank.
-6. Deploy.
-
-No environment variables are required.
-
 ## Save-Game Behavior
 
 The original C++ application stores history in `chess_save.txt`.
 
 The browser recreation stores the current game state and move history in `localStorage` on the current browser and device.
 
-## Original Source
+## Academic integrity note
 
-The original coursework code and supplied sample save file are preserved inside the `cpp/` folder.
+The original C++ file is preserved in the `cpp` folder. The web version is a separate interface recreation that translates the same rules and game state into browser-based interaction.
 
 ## Author
 
