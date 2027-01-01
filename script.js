@@ -1,12 +1,6 @@
 'use strict';
 
-/*
- * Add the public repository URL after creating the GitHub repository.
- * Example:
- * const REPOSITORY_URL =
- *   "https://github.com/FAIZANMUHAMMAD-311/pf-2025-chess-coursework";
- */
-const REPOSITORY_URL ="https://github.com/FAIZANMUHAMMAD-311/pf-2025-chess-coursework";
+const REPOSITORY_URL = "https://github.com/thefaizanmuhammad/pf-2025-chess-coursework";
 
 const BOARD_SIZE = 8;
 const STORAGE_KEY = "faizan-chess-save-v1";
