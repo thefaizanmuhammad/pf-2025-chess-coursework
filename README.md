@@ -5,7 +5,7 @@ A chess coursework project originally developed in C++ and recreated as a playab
 ## Live Links
 
 - **Live Demo:** https://pf-2025-chess-coursework.vercel.app
-- **GitHub Repository:** https://github.com/FAIZANMUHAMMAD-311/pf-2025-chess-coursework
+- **GitHub Repository:** https://github.com/thefaizanmuhammad/pf-2025-chess-coursework
 
 ## Project Overview
 
